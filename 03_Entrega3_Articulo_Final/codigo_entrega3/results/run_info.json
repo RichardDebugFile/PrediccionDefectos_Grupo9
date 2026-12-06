@@ -1,0 +1,13 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.5.4",
+  "pandas": "2.3.3",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "imbalanced-learn": "0.14.2",
+  "seed": 42,
+  "cv": "RepeatedStratifiedKFold(10 x 5)",
+  "ctgan": "0.12.1",
+  "torch": "2.11.0+cu128",
+  "cuda_disponible": true
+}

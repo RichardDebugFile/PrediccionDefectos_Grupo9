@@ -7,6 +7,8 @@ Código de la Entrega 2 (métodos y resultados preliminares). Evalúa un percept
 regresión logística (LR) y bosque aleatorio (RF) sobre los conjuntos NASA MDP
 de la réplica de GitHub publicada como D'', con y sin balanceo de clases.
 
+El [Entregable 3](03_Entrega3_Articulo_Final) reúne el artículo final, la presentación y los experimentos reproducibles.
+
 ## Estado
 
 | Pregunta | Qué cubre | Estado |
